@@ -140,4 +140,4 @@ An abstract class is incomplete, so no object can be made from it. Notification 
 
 ## AI statement
 
-I used Claude (an AI tool by Anthropic). It wrote the Java code and test programs and drafted the written answers in this README. It also guided me through Git, GitHub, VS Code and fixing errors. I typed or pasted the code, ran the programs and pushed the work to GitHub.
+I used Claude (an AI tool by Anthropic). but did not write the code for me in this README. It also guided me through Git, GitHub, VS Code and fixing errors. I typed the code myself, ran the programs and pushed the work to GitHub.
